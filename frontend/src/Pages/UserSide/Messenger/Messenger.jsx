@@ -10,7 +10,7 @@ function Messenger() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:7000/message/get-recent-chats", {
+      .get("http://192.168.1.30:7000/message/get-recent-chats", {
         headers: {
           Authorization: "Bearer " + localStorage.getItem("user-token"),
         },
@@ -26,7 +26,7 @@ function Messenger() {
   useEffect(() => {
     // Fetch all users using axios
     axios
-      .get("http://localhost:7000/user/get-all-users", {
+      .get("http://192.168.1.30:7000/user/get-all-users", {
         headers: {
           Authorization: "Bearer " + localStorage.getItem("user-token"),
         },

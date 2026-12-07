@@ -53,7 +53,7 @@ const BMRRecords = ({ selectedBMR, onClose }) => {
             }
           ),
           axios.post(
-            "http://localhost:7000/bmr-form/get-user-roles",
+            "http://192.168.1.30:7000/bmr-form/get-user-roles",
             { role_id: 4 },
             {
               headers: {

@@ -15,7 +15,7 @@ function ChatWindow() {
     const fetchMessages = async () => {
       try {
         const res = await axios.get(
-          `http://localhost:7000/message/messages/${userId}`,
+          `http://192.168.1.30:7000/message/messages/${userId}`,
           {
             headers: {
               Authorization: "Bearer " + localStorage.getItem("user-token"),
@@ -31,7 +31,7 @@ function ChatWindow() {
     fetchMessages();
 
     // Initialize socket connection
-    socketRef.current = io.connect("http://localhost:7000");
+    socketRef.current = io.connect("http://192.168.1.30:7000");
     socketRef.current.on("receiveMessage", (message) => {
       setMessages((prevMessages) => [...prevMessages, message]);
     });
